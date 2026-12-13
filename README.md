@@ -1,3 +1,6 @@
+<!-- s-mile:app-icon v1 -->
+<img src="./smile-app-icon.png" alt="앱 아이콘" width="72" height="72" />
+
 # Shortcut Desk
 
 Windows 전역 단축키를 목록에서 켜고 끄고, JavaScript로 동작을 등록하는 앱입니다.
